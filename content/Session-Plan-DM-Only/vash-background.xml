@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  VASH - Character Background, The Fractured Isles (3000 AF)
+  origin attribute key:
+    player    = from the player's own written background
+    wiki      = taken directly from the Fractured Isles wiki
+    suggested = new material added to tie the character into the setting (edit or delete freely)
+-->
+<character>
+
+  <identity>
+    <stageName>Vash</stageName>
+    <birthName origin="suggested">[Unrevealed - the name the character abandoned when the stage name took over]</birthName>
+    <race>Tiefling</race>
+    <class>Glamour Bard</class>
+    <alignment>Chaotic neutral</alignment>
+    <homeland>Red Dragon Province</homeland>
+    <appearance origin="wiki">Tall, purple skin, horns, non-functional wings. Well dressed.</appearance>
+    <likes origin="wiki">Seduction, money, power</likes>
+    <dislikes origin="suggested">Being called mediocre, silence after a performance, anyone who says "be practical"</dislikes>
+    <knownToPlayersNotCharacters origin="wiki">Occasionally gives in to magical corruption</knownToPlayersNotCharacters>
+  </identity>
+
+  <background>
+
+    <summary origin="player">
+      A talentless dreamer who made a bargain with a being of order to become the most gifted performer in the realm,
+      then discovered the gift was a second mind moving into their body.
+    </summary>
+
+    <earlyLife>
+      <setting origin="wiki">
+        The Red Dragon Province is a martial meritocracy governed from Emberhold Bastion by the Ancient Red Dragon Umeial.
+        Its creed is "Strength is demonstrated, not claimed." The province measures a person by what they contribute:
+        engineers, soldiers, farmers and disaster-response crews all hold equivalent rank. Its dominant faith is Kindra,
+        the Fervent Flame, god of fire, invention and the future.
+      </setting>
+      <family origin="player">
+        As a child, Vash's family and the other children aspired to be heroes, soldiers, sorcerers or farmers,
+        all good jobs that contribute to the nation. Vash wanted to perform.
+      </family>
+      <culturalFriction origin="suggested">
+        In a province where Umeial's stated philosophy is that "the only dishonour is performing strength you do not have",
+        a child who wanted to perform for a living heard a cruel double meaning in the creed. Art with no practical use
+        was treated as a hobby at best and as a refusal to contribute at worst. Kindra's teaching about looking forward and
+        building a better tomorrow was always pointed at forges and fortresses, never at songs.
+      </culturalFriction>
+    </earlyLife>
+
+    <adolescence origin="player">
+      <training>
+        In adolescence Vash began performing songs and learning instruments, and met failure again and again.
+        Vash was not bad, and after years of practice was competent, but never great. The gift simply was not there.
+      </training>
+      <rejection>
+        Those around them urged Vash to give up the fairy tale and do something meaningful or proper.
+        Over the months the light slowly dimmed. Vash travelled from town to town believing the people of the
+        province simply did not understand, and kept meeting the same rejection that had marked a childhood
+        spent on the streets.
+      </rejection>
+      <regionalColour origin="suggested">
+        Likely stops on the road: Cindervale, where the ashfield farmers wanted a song only when the harvest was in;
+        Pyrelearn, where the famously loud engineering campus drowned out every busker; and the Festival of Embers
+        during Ashwake, where inventors' explosions got a bigger crowd than any lute ever did.
+      </regionalColour>
+    </adolescence>
+
+    <theBargain>
+      <location origin="suggested">
+        The Scarlet Mountains, in the north of the province near the Frozen Wing, where the Firewatch has recently
+        been picking up readings it cannot classify.
+      </location>
+      <event origin="player">
+        While wandering the mountains one evening, Vash had visions of a golden woman offering inspiration and skill.
+        She showed Vash as a legendary performer, renowned throughout the realm. All of it could be theirs if they
+        accepted the deal and allowed the being to empower them. Vash accepted quickly, and awoke able to play the most
+        beautiful melodies and to dance and sing like a master.
+      </event>
+      <whySentToVash origin="player">
+        The golden woman was once a high-ranking commander in the army of the order. She saw Vash as a struggling soul
+        who embodied a determination she respected, and sent the vision to Vash alone. She did not cast a wide net:
+        she chose.
+      </whySentToVash>
+      <dreamNote origin="suggested">
+        Dreams in this world are never quite random, and Neithona, the Oneiric Weaver, sends them to all beings in the
+        material plane. The commander's vision is her own work, not Neithona's, but she may have needed the dream-paths
+        Neithona keeps open to reach the material plane unseen. Whether Neithona noticed, and chose not to intervene,
+        is an open question.
+      </dreamNote>
+      <goldenWoman origin="suggested">
+        Gold is how the commander's presence reads to a mortal mind: symmetrical, flawless, architectural.
+        She is not Shangotha, the god of order, though she carries the bearing of an officer and the same iconography.
+        This is exactly why those who hear Vash perform assume the gift is divine.
+      </goldenWoman>
+    </theBargain>
+
+    <riseOfVash origin="player">
+      Performing under the new stage name Vash, the performer began to earn praise and money.
+      The name of the bard with the golden voice and the lute sent from the heavens travelled far.
+      <consequencesOfFame origin="suggested">
+        Shangotha's clergy, and the Blue Dragon Province where his faith is dominant, treat Vash as blessed.
+        The Chromatic Inquisition, which operates in Shangotha's name, has taken a quiet interest in a performer
+        carrying Law-aligned magic that no registered order has sanctioned.
+      </consequencesOfFame>
+    </riseOfVash>
+
+    <theCost origin="player">
+      As Vash performed more, dreams came of the woman grown older, telling them the power was not free but came at the
+      cost of salvation. Then the voices began to echo while Vash was awake, and Vash realised it was not only a voice
+      but a second being inhabiting their body.
+      <whyTheWomanAges origin="suggested">
+        The woman ages in dreams because the entity is a fugitive cut off from the source that sustained it.
+        She is spending herself to stay hidden, and Vash's performances feed her. Each gift she gives is also a meal.
+      </whyTheWomanAges>
+    </theCost>
+
+  </background>
+
+  <theEntity>
+    <nature origin="player">
+      A being from the plane of order, fleeing the eternal planar war and taking refuge within Vash's body.
+      It is slowly consuming Vash through the gift, moulding them into its own form.
+      It is neither good nor bad. It is pure order.
+    </nature>
+    <cosmologicalPlacement origin="suggested">
+      Order, in the cosmology of the Isles, descends from the Prime Purpose (the Architect, the Unyielding Pattern,
+      the First Law), an Outer God whose nature is the elimination of all deviation. The entity is a deserter from the
+      Prime Purpose's host. To the host, a deserter is deviation, and deviation is to be corrected.
+    </cosmologicalPlacement>
+    <pursuers origin="suggested">
+      <name>The Correctors</name>
+      <description>
+        Agents of the Plane of Law sent to retrieve or erase the deserter. They do not hate Vash and will not bargain.
+        They will treat Vash as a container to be emptied. The closer they come, the more the world around Vash
+        becomes unnaturally orderly: perfect symmetry in a ruined room, a crowd that falls silent in unison.
+      </description>
+    </pursuers>
+    <secretKnowledge origin="suggested">
+      Having left the war, the entity knows how it is going. The Prime Purpose's prison is stable and reinforcing
+      as the world's institutions grow more rigid, while the Manic Blaze's prison is degrading fastest.
+      The host is mobilising, and the entity knows why it fled. Vash holds intelligence about the Outer God
+      prisons that no mortal institution has.
+    </secretKnowledge>
+    <chaosInTheBlood origin="suggested">
+      The Formless Mother's influence bleeds through tiefling bloodlines. Vash is a body that carries chaos in its blood
+      and order in its mind. Few beings in the Isles are so literally balanced between opposing principles.
+      This is part of why the entity chose Vash, and part of why Vash may survive it.
+    </chaosInTheBlood>
+  </theEntity>
+
+  <pathways origin="player">
+
+    <pathway id="excise">
+      <title>Remove the Entity</title>
+      <summary>Cast it out and return to being a talentless performer.</summary>
+      <whatItCosts>
+        The fame, the money, the gift. Vash is again the child on the street who was told to give up.
+        The entity must go somewhere, and the Correctors will follow it.
+      </whatItCosts>
+      <howItCouldHappen origin="suggested">
+        Removal needs a vessel strong enough to hold a being of order: an Ebony Order containment facility,
+        or an Eioran Vault artefact built to imprison beings of that magnitude. Either puts Vash directly into
+        the central conflict of the campaign.
+      </howItCouldHappen>
+      <thematicQuestion origin="suggested">
+        Can Vash live with an honest mediocre life after tasting greatness, in a province that values doing real work?
+      </thematicQuestion>
+    </pathway>
+
+    <pathway id="surrender">
+      <title>Be Consumed</title>
+      <summary>
+        Let the entity fully consume Vash through empowering performance. The more it consumes, the more powerful Vash
+        becomes, and the more of themselves they lose.
+      </summary>
+      <whatItCosts>
+        Identity, memory, and eventually the capacity to choose. Vash's art becomes flawless and mechanical.
+      </whatItCosts>
+      <howItCouldHappen origin="suggested">
+        Reckless use of the power by Vash, especially to seduce, to win, or to rise higher.
+        At the extreme, Vash becomes a living instrument of the Prime Purpose's pattern,
+        able to command a crowd, a court, or a battlefield into perfect obedience.
+      </howItCouldHappen>
+      <campaignTie origin="suggested">
+        A surrendered Vash is a natural tool for any faction convinced that the Crucible must be prevented from
+        reforming at any cost. A performance that locks a Vault site into rigid order is an attractive prospect to
+        those who think certainty is safety. It is the theme of the setting: the cost of certainty.
+      </campaignTie>
+    </pathway>
+
+    <pathway id="symbiosis">
+      <title>Symbiosis</title>
+      <summary>
+        Learn to operate alongside the entity, sharing the power to a lesser extent, with it helping to keep Vash safe
+        from the planar beings hunting the deserters.
+      </summary>
+      <whatItCosts>
+        A smaller gift, and the permanent presence of another mind. Vash must keep negotiating with it.
+      </whatItCosts>
+      <howItCouldHappen origin="suggested">
+        Learning to live with a being of pure order is the same lesson the warlock's chaos-worshipping monks teach:
+        that a force of destruction and creation need not consume the person who carries it.
+        The two teachings are mirrors, and the chaos monks and the entity could meet.
+        Neithona's theology also fits: destiny is what becomes possible when you are most fully yourself.
+      </howItCouldHappen>
+      <campaignTie origin="suggested">
+        A symbiotic Vash, paired with a warlock who has chosen to live alongside chaos, can stabilise the
+        site of the final confrontation: one holding order, one holding chaos, while the Crucible reforms between them.
+      </campaignTie>
+    </pathway>
+
+  </pathways>
+
+  <relationships origin="suggested">
+    <partyLink character="Warlock (Formless Mother)">
+      The natural mirror. Chaos and order, both bargains made out of wanting to be great, both slowly changing the host.
+      Their arcs should rhyme.
+    </partyLink>
+    <npcLink name="Umeial">
+      The Red Province's provincial dragon is direct, unpretentious and open to capability wherever it is found.
+      A meeting could go either way: Umeial might respect a performer's real skill, or notice that Vash
+      is performing strength Vash does not own.
+    </npcLink>
+    <npcLink name="Chromatic Inquisition">
+      Watching a celebrated performer with unregistered Law magic. They might start as admirers and end as jailers.
+    </npcLink>
+    <npcLink name="Ebony Order">
+      Imprisons beings that cannot safely exist in the world because of planar corruption.
+      Vash fits that description, whether or not Vash agrees.
+    </npcLink>
+  </relationships>
+
+  <plotHooks origin="suggested">
+    <hook>A concert goes subtly wrong: the audience applauds in perfect unison and keeps doing so after Vash stops.</hook>
+    <hook>The Correctors send a first scout, not a killer, but an offer to return the entity quietly.</hook>
+    <hook>Vash's dreams show the golden woman in a place that matches a Vault emergence site.</hook>
+    <hook>A Shangotha cleric asks Vash to perform at a trial, and the verdict changes with the music.</hook>
+    <hook>Back home, the Firewatch's unclassified readings in the northern Scarlet Mountains start matching Vash's dreams.</hook>
+    <hook>Someone Vash has taught or inspired starts imitating Vash's flawless style, and the entity notices.</hook>
+  </plotHooks>
+
+  <dmSecrets origin="suggested">
+    <secret>The entity's age and exhaustion are real. If it dies, Vash's talent dies with it, and so does the shield against the Correctors.</secret>
+    <secret>The Prime Purpose's host is mobilising because the plane's stability is shifting in response to the Crucible's resonance.</secret>
+    <secret>The entity chose Vash partly because of the chaos in their bloodline: a place the Correctors would not look.</secret>
+    <secret>Whether Neithona sent the dream is deliberately unanswered. It can be revealed in the symbiosis path as the moment Vash is shown the choice was theirs.</secret>
+  </dmSecrets>
+
+</character>
